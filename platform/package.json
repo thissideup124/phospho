@@ -51,7 +51,7 @@
     "eslint-config-next": "^14.2.7",
     "gridstack": "^10.2.1",
     "lucide-react": "^0.378.0",
-    "next": "^14.2.7",
+    "next": "^14.2.35",
     "next-themes": "^0.2.1",
     "node-fetch": "^3.3.2",
     "phospho": "^1.2.2",
